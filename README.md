@@ -44,4 +44,4 @@ The project includes five reusable workflows:
 - Building reusable prompt workflows.
 
 ## Author
-Rithwik
+Sangannagari Rithwik
